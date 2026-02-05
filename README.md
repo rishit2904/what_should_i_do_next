@@ -2,7 +2,7 @@
 
 A productivity and wellness application designed to help you stop overthinking and start doing. It provides personalized next-action recommendations based on your goals, schedule, and energy levels.
 
-![Demo](public/demo.webp)
+
 
 ## Features
 
